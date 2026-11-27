@@ -1,0 +1,37 @@
+.lead {
+  margin: 0.75rem 0 3rem;
+  max-width: 60ch;
+  font-size: 1.125rem;
+  color: var(--muted);
+}
+
+.faqTitle {
+  margin-bottom: 1rem;
+}
+
+.faq {
+  border-top: 1px solid var(--line);
+  max-width: 680px;
+}
+
+.item {
+  border-bottom: 1px solid var(--line);
+}
+
+.question {
+  padding: 1rem 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.125rem;
+  cursor: pointer;
+}
+
+.question:hover {
+  color: var(--cobalt);
+}
+
+.answer {
+  padding-bottom: 1rem;
+  color: var(--muted);
+  max-width: 60ch;
+}

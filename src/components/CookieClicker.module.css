@@ -1,0 +1,78 @@
+.clicker {
+  display: grid;
+  gap: 1rem;
+  justify-items: start;
+}
+
+.intro {
+  color: var(--muted);
+  margin-top: -0.625rem;
+  max-width: 34ch;
+}
+
+.count {
+  font-size: 1.125rem;
+}
+
+.count strong {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  margin-right: 0.25rem;
+}
+
+/* A cookie drawn with CSS: chocolate chips are radial gradients on a golden base */
+.cookie {
+  width: 180px;
+  height: 180px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  background:
+    radial-gradient(circle at 30% 32%, #4a2a14 0 7%, transparent 8%),
+    radial-gradient(circle at 62% 26%, #4a2a14 0 5%, transparent 6%),
+    radial-gradient(circle at 70% 58%, #4a2a14 0 7%, transparent 8%),
+    radial-gradient(circle at 40% 68%, #4a2a14 0 6%, transparent 7%),
+    radial-gradient(circle at 22% 55%, #4a2a14 0 4%, transparent 5%),
+    radial-gradient(circle at 50% 45%, #4a2a14 0 3%, transparent 4%),
+    radial-gradient(circle at 35% 30%, #e2a964, #c98a4b 60%, #a86b35);
+  box-shadow: inset -8px -10px 0 rgb(0 0 0 / 0.12), 0 10px 20px -10px rgb(74 42 20 / 0.7);
+  transition: transform 0.08s;
+}
+
+.cookie:hover {
+  transform: rotate(-4deg) scale(1.03);
+}
+
+.cookie:active {
+  transform: scale(0.94);
+}
+
+.shop {
+  display: grid;
+  gap: 0.75rem;
+  justify-items: start;
+}
+
+.perClick {
+  margin-left: 0.75rem;
+  color: var(--muted);
+}
+
+.buy {
+  padding: 0.625rem 1.125rem;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--yellow);
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.buy:disabled {
+  background: var(--surface);
+  color: var(--muted);
+  border-color: var(--line);
+  cursor: not-allowed;
+}

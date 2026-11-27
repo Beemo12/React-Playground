@@ -1,0 +1,104 @@
+.wrapper {
+  display: grid;
+  gap: 1rem;
+  justify-items: start;
+}
+
+.intro {
+  color: var(--muted);
+  margin-top: -0.625rem;
+}
+
+/* The trading card: yellow frame, inner panel tinted with the Pokémon's type color */
+.card {
+  width: min(100%, 300px);
+  min-height: 380px;
+  padding: 1rem;
+  border: 10px solid var(--yellow);
+  border-radius: 18px;
+  background:
+    linear-gradient(160deg, color-mix(in srgb, var(--type-color) 55%, white) 0%, var(--surface) 75%);
+  box-shadow: 0 12px 24px -12px rgb(27 35 64 / 0.45);
+  display: flex;
+  flex-direction: column;
+  transition: background 0.3s;
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.name {
+  font-weight: 800;
+  font-size: 1.5rem;
+  text-transform: capitalize;
+}
+
+.id {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.art {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  margin: 0.75rem 0;
+  border-radius: 8px;
+  background: rgb(255 255 255 / 0.6);
+  border: 1px solid color-mix(in srgb, var(--type-color) 60%, white);
+}
+
+.art img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+}
+
+.types {
+  display: flex;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.type {
+  padding: 0.125rem 0.75rem;
+  border-radius: 999px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.875rem;
+  text-transform: capitalize;
+  text-shadow: 0 1px 1px rgb(0 0 0 / 0.35);
+}
+
+.message {
+  margin: auto 0;
+  color: var(--muted);
+  text-align: center;
+}
+
+.button {
+  padding: 0.625rem 1.125rem;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button:hover:not(:disabled) {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}

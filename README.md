@@ -1,12 +1,62 @@
-# React + Vite
+# React Playground
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small multi-page React site I built to practise the basics: components, props, state, routing and fetching data from an API.
 
-Currently, two official plugins are available:
+**[Open the live site](https://beemo12.github.io/React-Playground/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<!-- Add a screenshot here: drag an image into this file on GitHub -->
 
-## Expanding the ESLint configuration
+## What's on it
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Home:** a short intro and my top 10 list of the Fast & Furious films
+- **Games:**
+  - a random Pokémon, loaded from [PokéAPI](https://pokeapi.co), shown as a trading card in the colour of its type
+  - a cookie clicker where you can buy grandmas that add extra cookies to every click
+- **Contact:** how to reach me, plus a small FAQ about the site
+
+## Built with
+
+- React 19 with function components and hooks (`useState`, `useEffect`, `useCallback`)
+- React Router (`HashRouter`, so it works on GitHub Pages)
+- CSS Modules for component styles
+- Vite for development and builds
+- Vitest and Testing Library for unit tests
+- GitHub Actions to test, build and deploy automatically
+
+## Project structure
+
+```
+src/
+├── main.jsx                 Entry point, sets up the router
+├── App.jsx                  Header, navigation and routes
+├── pages/                   One file per page (Home, Games, Contact)
+├── components/              AboutMe, Top10, Pokemon, CookieClicker (+ their tests)
+├── data/movies.js           The film list
+└── utils/                   Small helper functions (grandma prices, Pokémon types)
+```
+
+## Run it locally
+
+You need [Node.js](https://nodejs.org) 20 or newer.
+
+```
+npm install
+npm run dev
+```
+
+Other commands:
+
+```
+npm test         # run the unit tests
+npm run lint     # check the code with ESLint
+npm run build    # build the site into the dist folder
+```
+
+## What I learned
+
+- Splitting a UI into reusable components and passing data with props
+- Managing state, and why cookie prices must be rounded to keep the numbers whole
+- Fetching from an API with loading and error states, and cancelling old requests
+- Client-side routing with React Router
+- Testing components with Vitest and Testing Library
+- Automating tests and deployment with GitHub Actions

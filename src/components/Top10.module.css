@@ -1,0 +1,36 @@
+.intro {
+  color: var(--muted);
+  margin: 0.375rem 0 1.25rem;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  align-items: baseline;
+  padding: 0.875rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.number {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.75rem;
+  color: var(--cobalt);
+  line-height: 1;
+}
+
+.title {
+  font-size: 1.125rem;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
