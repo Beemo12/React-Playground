@@ -2,6 +2,8 @@
 
 A small multi-page React site I built to practise the basics: components, props, state, routing and fetching data from an API.
 
+<img width="1057" height="808" alt="screenshot of game" src="https://github.com/user-attachments/assets/68f5f6fa-9d43-4ebc-b45e-86a21881500f" />
+
 ## What's on it
 
 - **Home:** a short intro and my top 10 list of the Fast & Furious films
