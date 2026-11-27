@@ -2,10 +2,6 @@
 
 A small multi-page React site I built to practise the basics: components, props, state, routing and fetching data from an API.
 
-**[Open the live site](https://beemo12.github.io/React-Playground/)**
-
-<!-- Add a screenshot here: drag an image into this file on GitHub -->
-
 ## What's on it
 
 - **Home:** a short intro and my top 10 list of the Fast & Furious films
